@@ -15,7 +15,7 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^7.4.13"
+    "astro": "^7.4.14"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
@@ -23,7 +23,7 @@
     "prettier": "3.10.1",
     "prettier-plugin-astro": "1.1.2",
     "typescript": "^6.0.3",
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.170.0"
   },
   "engines": {
     "node": ">=24.20.0"
